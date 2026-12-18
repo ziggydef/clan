@@ -1,7 +1,7 @@
 package com.appcontrol
-import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
+import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -13,7 +13,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-class BlockActivity:Activity() {
+class BlockActivity:ComponentActivity() {
  companion object { const val EXTRA_PACKAGE="blocked_package" }
  override fun onCreate(savedInstanceState:Bundle?) {
   super.onCreate(savedInstanceState)
